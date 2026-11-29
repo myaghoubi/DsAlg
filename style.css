@@ -258,3 +258,10 @@ pre#code{max-height:46vh;overflow-y:auto}
 .btns .btn .ic{width:1em;height:1em;margin:0;vertical-align:-.15em}
 @media (max-width:480px){.btns{gap:3px}.btns .btn{padding-left:4px;padding-right:4px}.btns .btn .ic{width:.9em;height:.9em}}
 .btns .btn{white-space:nowrap;flex:none}
+
+/* ---- اسکرول‌بار ثابت برای پنجره‌ی اصلی (بدون خودپنهان‌شدن) ---- */
+html{overflow-y:scroll;scrollbar-width:auto;scrollbar-color:auto}
+html::-webkit-scrollbar,.stage::-webkit-scrollbar,.pane-code::-webkit-scrollbar,.rd::-webkit-scrollbar,#view::-webkit-scrollbar{width:8px;height:8px}
+html::-webkit-scrollbar-track,.stage::-webkit-scrollbar-track,.pane-code::-webkit-scrollbar-track,.rd::-webkit-scrollbar-track,#view::-webkit-scrollbar-track{background:var(--bd);opacity:.5}
+html::-webkit-scrollbar-thumb,.stage::-webkit-scrollbar-thumb,.pane-code::-webkit-scrollbar-thumb,.rd::-webkit-scrollbar-thumb,#view::-webkit-scrollbar-thumb{background:var(--sb);border-radius:6px;min-height:36px}
+.stage,.pane-code,.rd{scrollbar-width:auto;scrollbar-color:auto}
